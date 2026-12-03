@@ -6,5 +6,4 @@ def till_penningar(mynt):
     summa = 0
     for sort in mynt:
         summa += mynt[sort] * VALORER[sort]
-    print(summa)
     return summa
