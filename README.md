@@ -1,0 +1,36 @@
+## Möte 1 – Torsdag 3 december
+
+**Närvarande:** Eliska(PO), Leo(SM), Nassim  
+**Frånvarande:** Oranus, Bassam (inbjudna till Discord), samt en sjätte gruppmedlem som inte svarat trots kontaktförsök (gruppen består därmed i praktiken av 5 personer).
+
+### Beslut & Organisation
+* Skapade en gemensam Discord-server för kommunikation och bjöd in samtliga gruppmedlemmar.
+* Bestämde upplägg för kommande möten (online-möten på förmiddagar samt fysiska möten under lektionstid på eftermiddagarna).
+* Satte upp Kanban-board på GitHub Projects.
+* Nästa möte bokades till fredag kl. 10:00 (online).
+
+### Arbete & Iteration 1
+* Gick igenom projektupplägget och påbörjade **Iteration 1** (1525 års myntordning).
+* Fördelade uppgifter för omräkning och validering.
+
+### Observationer / Utmaningar (Retrospektiv)
+* Eftersom delar av gruppen saknades vid uppstarten behövde mycket tid läggas på att strukturera arbetet på plats.
+* Behov identifierades av tydligare gemensamma riktlinjer kring kodstandard, språkbruk och granskning innan kod laddas upp på GitHub.
+
+## Möte 2 – Fredag 4 december (online kl. 10:00)
+
+**Närvarande:** Eliska (PO/SM), Leo, Bassem, (Oranus via chat)
+**Frånvarande / ej nåbara:** Nassim, Immanuel fortfarande inte hörts av.
+
+### Beslut & Organisation
+* Eliska tar rollerna som både Product Owner och Scrum Master (då den tilltänkta PO-rollen inte varit aktiv/närvarande), och de övriga fyra medlemmarna agerar Developers.
+* Fyra uppgifter för **Iteration 2** (1790 års myntordning, *skilling* och blandade valörer) har lagts upp på Kanban-boarden så att varje utvecklare kan ta varsin uppgift.
+
+### Arbete & Iteration 2
+* SM skapade och fördelade upp arbetet för Iteration 2 i fyra tydliga uppgifter på Kanban-boarden så att varje utvecklare har ett eget område att fokusera på.
+* Teamet behöver komma överens om ett gemensamt sätt att hantera omräkningar, bråk och avrundning så att alla räknar likadant.
+* Genomförde kort avstämning mellan Eliška, Leo och Bassem kring arbetsupplägg och tillgänglighet (Bassem var upptagen med jobb idag men planerar att vara mer tillgänglig kommande dagar).
+
+### Utmaningar & Risker
+* **Olika tillgänglighet:** Oranus arbetar dagtid (10–18) och föredrar kvällar/helger, Leo och Bassem är flexibla, medan Eliška inte kan arbeta kvällar eller helger. Det skapar utmaningar för gemensam synkronisering i ett kursmoment där samarbetsprocessen står i centrum.
+* **Ojämn närvaro och kommunikation:** Vissa medlemmar har varit svåra att nå eller inte deltagit i planeringen.
