@@ -13,12 +13,13 @@ from silverguiden.validation_1525 import (
     ("  Mark  ", "mark"),
     ("ÖRTUG", "örtug"),
     ("daler", "daler"),
+    ("Skilling", "skilling"),
 ])
 def test_validate_coin_name_ok(namn, forvantat):
     assert validate_coin_name(namn) == forvantat
 
 
-@pytest.mark.parametrize("ogiltigt_namn", ["", "   ", "skilling", "okänd", 123, None])
+@pytest.mark.parametrize("ogiltigt_namn", ["", "   ", "okänd", 123, None])
 def test_validate_coin_name_fel(ogiltigt_namn):
     with pytest.raises(ValueError):
         validate_coin_name(ogiltigt_namn)
