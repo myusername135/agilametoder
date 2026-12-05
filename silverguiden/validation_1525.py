@@ -10,12 +10,17 @@ VALID_COINS_1525 = (
     "riksdaler",
 )
 
+#Tillåtna myntvalörer för 1790
+VALID_COINS_1790 = (
+    "skilling",
+)
+
 def validate_coin_name(coin_name: str) -> str:
     """Kontrollerar att myntnamnet är en giltig sträng från 1525 års system."""
     if not isinstance(coin_name, str) or not coin_name.strip():
         raise ValueError("Coin name must be a non-empty string.")
     normalized_name = coin_name.strip().lower()
-    if normalized_name not in VALID_COINS_1525:
+    if normalized_name not in VALID_COINS_1525 and normalized_name not in VALID_COINS_1790:
         raise ValueError(f"Unknown coin denomination: {coin_name}")
     return normalized_name
 
