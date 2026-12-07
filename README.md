@@ -34,3 +34,22 @@
 ### Utmaningar & Risker
 * **Olika tillgänglighet:** Oranus arbetar dagtid (10–18) och föredrar kvällar/helger, Leo och Bassem är flexibla, medan Eliška inte kan arbeta kvällar eller helger. Det skapar utmaningar för gemensam synkronisering i ett kursmoment där samarbetsprocessen står i centrum.
 * **Ojämn närvaro och kommunikation:** Vissa medlemmar har varit svåra att nå eller inte deltagit i planeringen.
+
+## Möte 3 – Måndag 7 december (kl. 13:00)
+
+**Närvarande:** Leo (PO/SM), Eliska, Nassim, Bassem, Oranus  
+**Frånvarande:** Immanuel (har fortfarande inte gått att nå)
+
+### Beslut & Organisation
+* Leo tog rollerna som både Product Owner och Scrum Master eftersom en gruppmedlem saknades.
+* Gick igenom hur GitHub Projects och Kanban-boarden fungerar, så att alla vet hur man tar, uppdaterar och flyttar en uppgift.
+* Förtydligade att varje utvecklare själv väljer sin uppgift på boarden.
+
+### Arbete & Iteration 3
+* PO lade upp fyra uppgifter för **Iteration 3** (silvervikt per valör, utifrån 24,83 g silver per daler/riksdaler): silvervikt per valör, total silvervikt för flera mynt, avrundning och precision samt verifiering mot specifikationen.
+* Förtydligade arbetsuppgifterna och acceptanskriterierna för varje uppgift.
+* Två utvecklare har uppgifter från både Iteration 2 och 3 till nästa möte. Teamet hjälps åt om det behövs, och läget stäms av på nästa möte.
+
+### Observationer / Utmaningar (Retrospektiv)
+* Mötet var kort (ca 15–20 min) och fokuserade på att alla ska förstå arbetsflödet i GitHub.
+* Alla gruppmedlemmar utom en är nu aktiva, vilket gör det lättare att fördela arbetet jämnt.
