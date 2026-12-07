@@ -4,6 +4,7 @@ from fractions import Fraction
 
 import pytest
 
+from silverguiden.fran_penning import fran_penningar
 from silverguiden.myntordning_1790 import (
     ORE_PER_DALER,
     SKILLING_PER_DALER,
@@ -90,3 +91,35 @@ def test_negativt_antal():
 def test_fel_typ_pa_antal(antal):
     with pytest.raises(TypeError):
         till_penningar_1790(antal, "skilling")
+
+
+def test_24_skilling_motsvarar_exemplet_i_specifikationen():
+    penningar = till_penningar_1790(24, "skilling")
+
+    assert penningar == 384
+    assert omrakna_1790(24, "skilling", "daler") == Fraction(1, 2)
+    assert omrakna_1790(24, "skilling", "öre") == 16
+    assert fran_penningar(penningar, "mark") == 2
+
+
+@pytest.mark.parametrize(
+    "valor, forvantad_andel",
+    [
+        ("daler", Fraction(1, 1)),
+        ("mark", Fraction(1, 4)),
+        ("ferding", Fraction(1, 16)),
+        ("öre", Fraction(1, 32)),
+        ("skilling", Fraction(1, 48)),
+        ("örtug", Fraction(1, 96)),
+        ("fyrk", Fraction(1, 128)),
+        ("penning", Fraction(1, 768)),
+    ],
+)
+def test_andelar_av_en_daler_enligt_specifikationen(valor, forvantad_andel):
+    if valor == "skilling":
+        andel = omrakna_1790(1, "skilling", "daler")
+    else:
+        antal_av_valoren_per_daler = fran_penningar(768, valor)
+        andel = Fraction(1, 1) / antal_av_valoren_per_daler
+
+    assert andel == forvantad_andel
