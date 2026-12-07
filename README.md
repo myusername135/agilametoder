@@ -35,7 +35,7 @@
 * **Olika tillgänglighet:** Oranus arbetar dagtid (10–18) och föredrar kvällar/helger, Leo och Bassem är flexibla, medan Eliška inte kan arbeta kvällar eller helger. Det skapar utmaningar för gemensam synkronisering i ett kursmoment där samarbetsprocessen står i centrum.
 * **Ojämn närvaro och kommunikation:** Vissa medlemmar har varit svåra att nå eller inte deltagit i planeringen.
 
-## Möte 3 – Måndag 7 december (kl. 13:00)
+## Möte 3 – Måndag 7 december (kl. 12:30)
 
 **Närvarande:** Leo (PO/SM), Eliska, Nassim, Bassem, Oranus  
 **Frånvarande:** Immanuel (har fortfarande inte gått att nå)
