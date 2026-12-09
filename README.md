@@ -53,3 +53,21 @@
 ### Observationer / Utmaningar (Retrospektiv)
 * Mötet var kort (ca 15–20 min) och fokuserade på att alla ska förstå arbetsflödet i GitHub.
 * Alla gruppmedlemmar utom en är nu aktiva, vilket gör det lättare att fördela arbetet jämnt.
+
+## Möte 4 – Onsdag 9 december (kl. 09:45, online)
+
+**Närvarande:** Leo (SM), Nassim (PO), Eliska, Oranus  
+**Frånvarande:** Bassem, Immanuel (har inte gått att nå)
+
+### Beslut & Organisation
+* Nassim (PO) lade upp tre uppgifter för **Iteration 4** på Kanban-boarden, en per utvecklare.
+* Arbetssättet är oförändrat: varje utvecklare väljer själv sin uppgift och siktar på att bli klar före nästa sprint. Frågor om krav går till PO och frågor om arbetssätt eller hinder till SM.
+
+### Arbete & Iteration 4
+* Iteration 4 omfattar metallvärde utifrån dagspris per gram samt samlarvärde (10 kr per år).
+* Inför mötet delade Eliska en video om hur man navigerar i GitHub, för att alla ska kunna arbeta i samma flöde.
+
+### Observationer / Utmaningar (Retrospektiv)
+* Mötet var kort (ca 15 min), eftersom arbetssättet nu är etablerat.
+* Uppgifterna #6 (Iteration 2) och #13 (Iteration 3) är tilldelade men ännu inte påbörjade. SM har kontaktat ansvarig utvecklare, som meddelat att de skulle bli klara 9/12. Läget följs upp på nästa möte (10/12).
+* En gruppmedlem har inte gått att nå sedan kursstarten trots flera kontaktförsök.
