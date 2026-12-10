@@ -71,3 +71,27 @@
 * Mötet var kort (ca 15 min), eftersom arbetssättet nu är etablerat.
 * Uppgifterna #6 (Iteration 2) och #13 (Iteration 3) är tilldelade men ännu inte påbörjade. SM har kontaktat ansvarig utvecklare, som meddelat att de skulle bli klara 9/12. Läget följs upp på nästa möte (10/12).
 * En gruppmedlem har inte gått att nå sedan kursstarten trots flera kontaktförsök.
+
+## Möte 5 – Torsdag 10 december (kl. 12:45, online)
+
+**Närvarande:** Nassim (SM), Oranus (PO), Eliska, Leo  
+**Frånvarande:** Bassam, Immanuel (har inte gått att nå)
+
+### Beslut & Organisation
+* Nassim tog rollen som Scrum Master och Oranus rollen som Product Owner. Eliska och Leo agerade Developers.
+* PO lägger upp två uppgifter för **Iteration 5** på Kanban-boarden.
+* Arbetssättet är oförändrat: varje utvecklare väljer själv sin uppgift på boarden.
+* Bassam involveras inte längre i gruppuppgiften, eftersom han inte har varit närvarande eller aktiv under kursen. Övriga medlemmar tar över hans uppgifter.
+* Nassim skapar PowerPoint-presentationen och delar en länk, så att alla medlemmar kan gå in och arbeta i den.
+* Nästa möte bokades till fredag 11 december kl. 09:45.
+
+### Arbete & Iteration 5
+* Påbörjade **Iteration 5** (realtidspris för silver från extern källa).
+* Uppgifterna #6 (Iteration 2), #13 (Iteration 3) och #17 (Iteration 4) är fortfarande inte gjorda. De var tilldelade Bassam och fördelas nu om, så att de övriga medlemmarna tar varsin uppgift.
+* Planerade inför presentationen.
+
+### Observationer / Utmaningar (Retrospektiv)
+* Uppföljning från Möte 4: #6 och #13 skulle ha varit klara 9/12 men blev inte gjorda. Tillsammans med #17 görs de nu av resterande medlemmar.
+* Två gruppmedlemmar (Bassam och Immanuel) är inte aktiva i kursen, vilket innebär att de fyra övriga får en större arbetsbörda för att täcka upp.
+* Planeringen är anpassad så att gruppen ska hinna klart med alla iterationer trots bortfallet.
+* Mötet tog ca 25 min.
