@@ -30,3 +30,8 @@ def silver_weight_per_coin(denomination: str) -> Fraction:
     # Andel av en daler beräknas via gemensam bas i penningar.
     share_of_daler = Fraction(COIN_VALUES_IN_PENNINGAR[clean_name], PENNINGAR_PER_DALER)
     return SILVER_GRAMS_PER_DALER * share_of_daler
+
+
+def format_silver_weight(weight):
+    # Visa silvervikten med tre decimaler och decimalkomma.
+    return f"{weight:.3f} g".replace(".", ",")
