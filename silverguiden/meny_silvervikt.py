@@ -12,40 +12,40 @@ def berakna_silvervikt(input_func=input, print_func=print) -> None:
     mynt: dict[str, int] = {}
     tillatna_valor = list(dict.fromkeys((*VALID_COINS_1525, *VALID_COINS_1790)))
 
-    print("\n--- Beräkna silvervikt ---")
+    print_func("\n--- Beräkna silvervikt ---")
 
     while True:
-        print("\nVälj mynt:")
+        print_func("\nVälj mynt:")
         for index, valor in enumerate(tillatna_valor, start=1):
-            print(f"  {index}. {valor}")
+            print_func(f"  {index}. {valor}")
 
-        val_text = input("Valör (nummer): ").strip()
+        val_text = input_func("Valör (nummer): ").strip()
         try:
             val_nummer = int(val_text)
             if not (1 <= val_nummer <= len(tillatna_valor)):
-                print(f"Ogiltigt val. Ange ett nummer mellan 1 och {len(tillatna_valor)}.")
+                print_func(f"Ogiltigt val. Ange ett nummer mellan 1 och {len(tillatna_valor)}.")
                 continue
         except ValueError:
-            print("Ogiltigt val. Ange ett nummer.")
+            print_func("Ogiltigt val. Ange ett nummer.")
             continue
 
         valor = tillatna_valor[val_nummer - 1]
 
-        antal_text = input("Ange antal: ").strip()
+        antal_text = input_func("Ange antal: ").strip()
         try:
             antal = int(antal_text)
             if antal <= 0:
-                print("Antalet måste vara större än 0.")
+                print_func("Antalet måste vara större än 0.")
                 continue
         except ValueError:
-            print("Ogiltigt antal. Ange ett heltal.")
+            print_func("Ogiltigt antal. Ange ett heltal.")
             continue
 
         mynt[valor] = mynt.get(valor, 0) + antal
 
-        fler = input("Vill du lägga till fler mynt? (j/n): ").strip().lower()
+        fler = input_func("Vill du lägga till fler mynt? (j/n): ").strip().lower()
         if fler not in ("j", "ja"):
             break
 
     total_vikt = total_silver_weight(mynt)
-    print(f"Total silvervikt: {_formatera_gram(total_vikt)}")
+    print_func(f"Total silvervikt: {_formatera_gram(total_vikt)}")
