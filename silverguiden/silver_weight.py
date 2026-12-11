@@ -34,4 +34,4 @@ def silver_weight_per_coin(denomination: str) -> Fraction:
 
 def format_silver_weight(weight):
     # Visa silvervikten med tre decimaler och decimalkomma.
-    return f"{weight:.3f} g".replace(".", ",")
+    return f"{round(float(weight) + 1e-9, 3):.3f} g".replace(".", ",")
