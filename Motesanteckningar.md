@@ -106,7 +106,7 @@
 * Oranus lade upp tre uppgifter för terminalmenyn på Kanban-boarden, en per menyval.
 * Uppgiften för myntomräkning omfattade även att bygga huvudmenyn och koppla in de andra menyvalen.
 
-### Arbete & Iteration 5
+### Arbete 
 * **Menyval 1 – Räkna om mynt:** Användaren anger antal, vilken valör mynten har och vilken valör de ska räknas om till.
 * **Menyval 2 – Beräkna silvervikt:** Användaren anger valör och antal för ett eller flera mynt. Programmet visar den totala vikten i gram med tre decimaler.
 * **Menyval 3 – Beräkna samlarvärde:** Användaren anger valör och präglingsår. Programmet använder det hämtade silverpriset för att visa metallvärdet, ålderspåslaget på 10 kr per år och det totala samlarvärdet.
