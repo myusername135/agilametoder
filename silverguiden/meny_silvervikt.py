@@ -1,5 +1,6 @@
 from silverguiden.total_silver_weight import total_silver_weight
 from silverguiden.validation_1525 import VALID_COINS_1525, VALID_COINS_1790
+from silverguiden.silver_price import get_silver_price
 
 
 # Konverterar Fraction till float med liten marginal så att det fungerar på alla Python-versioner och ger korrekt avrundning.
@@ -13,6 +14,13 @@ def berakna_silvervikt(input_func=input, print_func=print) -> None:
     tillatna_valor = list(dict.fromkeys((*VALID_COINS_1525, *VALID_COINS_1790)))
 
     print_func("\n--- Beräkna silvervikt ---")
+    try:
+        pris_info = get_silver_price()
+        print_func(f"Aktuellt silverpris: {pris_info['price_per_gram']} kr/g")
+        if pris_info.get("warning"):
+            print_func(pris_info["warning"])
+    except RuntimeError as exc:
+        print_func(f"Kunde inte hämta silverpris: {exc}")
 
     while True:
         print_func("\nVälj mynt:")
