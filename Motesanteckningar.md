@@ -96,7 +96,7 @@
 * Planeringen är anpassad så att gruppen ska hinna klart med alla iterationer trots bortfallet.
 * Mötet tog ca 25 min.
 
-## Möte 6 – Fredag 11 december (kl. 09:45)
+## Möte 6 – Fredag 11 december (kl. 09:45, online)
 
 **Närvarande:** Oranus (SM och PO), Eliska, Leo, Nassim  
 **Frånvarande:** Bassam, Immanuel
