@@ -95,3 +95,24 @@
 * Två gruppmedlemmar (Bassam och Immanuel) är inte aktiva i kursen, vilket innebär att de fyra övriga får en större arbetsbörda för att täcka upp.
 * Planeringen är anpassad så att gruppen ska hinna klart med alla iterationer trots bortfallet.
 * Mötet tog ca 25 min.
+
+## Möte 6 – Fredag 11 december (kl. 09:45)
+
+**Närvarande:** Oranus (SM och PO), Eliska, Leo, Nassim  
+**Frånvarande:** Bassam, Immanuel
+
+### Beslut & Organisation
+* Oranus tog rollen som Scrum Master och tog även över rollen som Product Owner eftersom Bassam, som skulle vara PO, var frånvarande.
+* Oranus lade upp tre uppgifter för terminalmenyn på Kanban-boarden, en per menyval.
+* Uppgiften för myntomräkning omfattade även att bygga huvudmenyn och koppla in de andra menyvalen.
+
+### Arbete & Iteration 5
+* **Menyval 1 – Räkna om mynt:** Användaren anger antal, vilken valör mynten har och vilken valör de ska räknas om till.
+* **Menyval 2 – Beräkna silvervikt:** Användaren anger valör och antal för ett eller flera mynt. Programmet visar den totala vikten i gram med tre decimaler.
+* **Menyval 3 – Beräkna samlarvärde:** Användaren anger valör och präglingsår. Programmet använder det hämtade silverpriset för att visa metallvärdet, ålderspåslaget på 10 kr per år och det totala samlarvärdet.
+
+### Observationer / Utmaningar (Retrospektiv)
+* Uppdelningen av menyn gjorde det möjligt att jobba parallellt och använda funktionerna som redan fanns i programmet.
+* Två gruppmedlemmar (Bassam och Immanuel) är inte aktiva i kursen, vilket innebär att de fyra övriga får en större arbetsbörda för att täcka upp.
+* Gruppen behöver provköra hela menyn när alla tre menyval är inkopplade inför redovisningen.
+* Mötet tog ca 35 min.
