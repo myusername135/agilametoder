@@ -43,8 +43,14 @@ def berakna_silvervikt(input_func=input, print_func=print) -> None:
 
         mynt[valor] = mynt.get(valor, 0) + antal
 
-        fler = input_func("Vill du lägga till fler mynt? (j/n): ").strip().lower()
-        if fler not in ("j", "ja"):
+        while True:
+            fler = input_func("Vill du lägga till fler mynt? (j/n): ").strip().lower()
+            if fler not in ("j", "ja", "n", "nej"):
+                print_func("Ogiltigt svar. Svara med 'j' eller 'n'.")
+                continue
+            break
+
+        if fler in ("n", "nej"):
             break
 
     total_vikt = total_silver_weight(mynt)
