@@ -5,9 +5,11 @@ from fractions import Fraction
 # Värde i penningar för varje valör, största först.
 VALORER = {
     "daler": 768,
+    "riksdaler": 768,
     "mark": 192,
     "ferding": 48,
     "öre": 24,
+    "skilling": 16,
     "örtug": 8,
     "fyrk": 6,
     "penning": 1,
