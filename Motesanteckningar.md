@@ -116,3 +116,18 @@
 * Två gruppmedlemmar (Bassam och Immanuel) är inte aktiva i kursen, vilket innebär att de fyra övriga får en större arbetsbörda för att täcka upp.
 * Gruppen behöver provköra hela menyn när alla tre menyval är inkopplade inför redovisningen.
 * Mötet tog ca 35 min.
+
+* ## Möte 7 – Måndag 14 december (online)
+
+**Närvarande:** Eliska (PO/SM), Leo, Nassim, Oranus (deltog inledningsvis)  
+**Frånvarande:** Bassam, Immanuel
+
+### Beslut & Organisation
+- Eliska tog rollerna som både Product Owner och Scrum Master.
+- Inga nya utvecklingsuppgifter delades ut under mötet.
+- Teamet fokuserade på upplägget och förberedelserna inför slutpresentationen.
+
+### Arbete & Presentation
+- Gick igenom information kring slutpresentationen.
+- Oranus meddelade att hon kommer att bidra med underlag kring sin kod för presentationen.
+- Påbörjade arbetet med presentationen (bl.a. bakgrundsbilder och struktur).
