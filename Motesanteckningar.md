@@ -117,7 +117,7 @@
 * Gruppen behöver provköra hela menyn när alla tre menyval är inkopplade inför redovisningen.
 * Mötet tog ca 35 min.
 
-* ## Möte 7 – Måndag 14 december (online)
+## Möte 7 – Måndag 14 december (online)
 
 **Närvarande:** Eliska (PO/SM), Leo, Nassim, Oranus (deltog inledningsvis)  
 **Frånvarande:** Bassam, Immanuel
