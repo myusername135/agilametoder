@@ -10,10 +10,12 @@ VALID_COINS_1525 = (
     "riksdaler",
 )
 
-#Tillåtna myntvalörer för 1790
+# Tillåtna myntvalörer för 1790
 VALID_COINS_1790 = (
     "skilling",
 )
+
+MENU_COINS = tuple(coin for coin in VALID_COINS_1525 + VALID_COINS_1790 if coin != "riksdaler")
 
 def validate_coin_name(coin_name: str) -> str:
     """Kontrollerar att myntnamnet är en giltig sträng från 1525 års system."""

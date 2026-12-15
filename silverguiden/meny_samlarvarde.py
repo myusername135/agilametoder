@@ -3,7 +3,7 @@ from datetime import date
 from silverguiden.collector_value import total_collector_value
 from silverguiden.silver_price import get_silver_price
 from silverguiden.silver_value import silver_value_per_coin
-from silverguiden.validation_1525 import VALID_COINS_1525, VALID_COINS_1790
+from silverguiden.validation_1525 import MENU_COINS
 
 ALDERSPASLAG_PER_AR = 10
 
@@ -54,7 +54,7 @@ def _ange_praglingsar(aktuellt_ar, input_func, print_func) -> int:
 
 def berakna_samlarvarde(input_func=input, print_func=print) -> None:
     """Menyval 3: Beräkna metallvärde, ålderspåslag och samlarvärde för ett mynt."""
-    tillatna_valorer = list(dict.fromkeys((*VALID_COINS_1525, *VALID_COINS_1790)))
+    tillatna_valorer = list(MENU_COINS)
 
     print_func("\n--- Beräkna samlarvärde ---")
     try:
