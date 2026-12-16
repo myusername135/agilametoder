@@ -19,7 +19,7 @@
 
 ## Möte 2 – Fredag 4 december (online kl. 10:00)
 
-**Närvarande:** Eliska (PO/SM), Leo, Bassem, (Oranus via chat)
+**Närvarande:** Eliska (PO/SM), Leo, Bassam, (Oranus via chat)
 **Frånvarande / ej nåbara:** Nassim, Immanuel fortfarande inte hörts av.
 
 ### Beslut & Organisation
@@ -37,8 +37,8 @@
 
 ## Möte 3 – Måndag 7 december (kl. 12:30)
 
-**Närvarande:** Leo (PO/SM), Eliska, Nassim, Bassem, Oranus  
-**Frånvarande:** Immanuel (har fortfarande inte gått att nå)
+**Närvarande:** Leo (PO/SM), Eliska, Nassim, Oranus  
+**Frånvarande:** Bassam, Immanuel (har fortfarande inte gått att nå)
 
 ### Beslut & Organisation
 * Leo tog rollerna som både Product Owner och Scrum Master eftersom en gruppmedlem saknades.
@@ -57,7 +57,7 @@
 ## Möte 4 – Onsdag 9 december (kl. 09:45, online)
 
 **Närvarande:** Leo (SM), Nassim (PO), Eliska, Oranus  
-**Frånvarande:** Bassem, Immanuel (har inte gått att nå)
+**Frånvarande:** Bassam, Immanuel (har inte gått att nå)
 
 ### Beslut & Organisation
 * Nassim (PO) lade upp tre uppgifter för **Iteration 4** på Kanban-boarden, en per utvecklare.
