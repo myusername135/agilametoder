@@ -16,7 +16,7 @@ def test_silver_weight():
 
 
 def test_format_silver_weight():
+    # Kontrollerar att silvervikten för en mark visas med tre decimaler och decimalkomma
     weight = silver_weight_per_coin("mark")
-
     assert weight == Fraction("6.2075")
     assert format_silver_weight(weight) == "6,208 g"
