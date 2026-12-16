@@ -44,7 +44,7 @@ Utgångspunkten är att 1 daler eller riksdaler innehåller 24,83 g silver. Övr
 
 ### 3. Beräkna samlarvärde
 
-Räknar ut ett myntsamlings värde. Varje mynts värde består av två delar:
+Räknar ut värdet på ett mynt. Varje mynts värde består av två delar:
 
 - **Silvervärdet:** silvervikten multiplicerad med dagens silverpris per gram
 - **Ålderstillägg:** 10 kr för varje år sedan myntet präglades
