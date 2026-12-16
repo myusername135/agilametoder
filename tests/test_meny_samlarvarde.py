@@ -55,9 +55,9 @@ def _kor_med_inmatningar(monkeypatch, svar, pris=FARSKT_PRIS):
     return "\n".join(utskrifter)
 
 
-def test_riksdaler_fran_1790_enligt_specifikationen(monkeypatch):
-    # riksdaler (8), präglad 1790, silverpris 16,86 kr/g
-    output = _kor_med_inmatningar(monkeypatch, ["8", "1790"])
+def test_daler_fran_1790_enligt_specifikationen(monkeypatch):
+    # daler/riksdaler (7), präglad 1790, silverpris 16,86 kr/g
+    output = _kor_med_inmatningar(monkeypatch, ["7", "1790"])
     assert "Metallvärde: 418,63 kr" in output
     assert "Ålderspåslag: 2 360,00 kr (236 år x 10 kr)" in output
     assert "Samlarvärde: 2 778,63 kr" in output
@@ -67,7 +67,7 @@ def test_riksdaler_fran_1790_enligt_specifikationen(monkeypatch):
     "val, metallvarde, samlarvarde",
     [
         ("4", "13,08 kr", "2 373,08 kr"),  # öre
-        ("9", "8,72 kr", "2 368,72 kr"),  # skilling
+        ("8", "8,72 kr", "2 368,72 kr"),  # skilling
     ],
 )
 def test_ore_och_skilling_enligt_specifikationen(monkeypatch, val, metallvarde, samlarvarde):
@@ -77,36 +77,44 @@ def test_ore_och_skilling_enligt_specifikationen(monkeypatch, val, metallvarde, 
 
 
 def test_visar_silverpris_och_nar_det_hamtades(monkeypatch):
-    output = _kor_med_inmatningar(monkeypatch, ["8", "1790"])
+    output = _kor_med_inmatningar(monkeypatch, ["7", "1790"])
     assert "Silverpris: 16,86 kr/g (hämtat 2026-12-14 10:00:00)" in output
     assert "Varning" not in output
 
 
 def test_varnar_nar_sparat_pris_anvands(monkeypatch):
-    output = _kor_med_inmatningar(monkeypatch, ["8", "1790"], pris=SPARAT_PRIS)
+    output = _kor_med_inmatningar(monkeypatch, ["7", "1790"], pris=SPARAT_PRIS)
     assert "hämtat 2026-12-10 18:32:07" in output
     assert "Varning: Källan svarade inte. Använder sparat pris" in output
     assert "Samlarvärde: 2 778,63 kr" in output
 
 
 def test_mynt_praglat_i_ar_far_inget_alderspaslag(monkeypatch):
-    output = _kor_med_inmatningar(monkeypatch, ["8", "2026"])
+    output = _kor_med_inmatningar(monkeypatch, ["7", "2026"])
     assert "Ålderspåslag: 0,00 kr (0 år x 10 kr)" in output
     assert "Samlarvärde: 418,63 kr" in output
+
+
+def test_menyn_visar_inte_riksdaler_som_dubblett(monkeypatch):
+    # Riksdaler är samma mynt som daler och visas därför inte som eget val.
+    output = _kor_med_inmatningar(monkeypatch, ["7", "1790"])
+    assert "7. daler" in output
+    assert "8. skilling" in output
+    assert "riksdaler" not in output
 
 
 def test_ogiltiga_inmatningar(monkeypatch):
     output = _kor_med_inmatningar(monkeypatch, [
         "abc",
         "99",
-        "8",
+        "7",
         "sjuttonhundra",
         "0",
         "2027",
         "1790",
     ])
     assert "Ogiltigt val. Ange ett nummer." in output
-    assert "Ange ett nummer mellan 1 och 9" in output
+    assert "Ange ett nummer mellan 1 och 8" in output
     assert "Ogiltigt årtal" in output
     assert "större än 0" in output
     assert "framtiden" in output
@@ -124,8 +132,8 @@ def test_avbryter_om_silverpris_saknas(monkeypatch):
 def test_menyval_3_anropas_fran_main(monkeypatch, capsys):
     import main
 
-    # Menyval 3, riksdaler, präglingsår 1790 och sedan Avsluta.
-    monkeypatch.setattr("sys.stdin", io.StringIO("3\n8\n1790\n4\n"))
+    # Menyval 3, daler/riksdaler, präglingsår 1790 och sedan Avsluta.
+    monkeypatch.setattr("sys.stdin", io.StringIO("3\n7\n1790\n4\n"))
     monkeypatch.setattr(meny_samlarvarde, "get_silver_price", lambda: FARSKT_PRIS)
 
     main.main()

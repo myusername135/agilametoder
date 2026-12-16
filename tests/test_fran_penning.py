@@ -18,8 +18,28 @@ SPECIFIKATION = {
 }
 
 
+# Valörer ur 1790 års myntordning som också går att räkna om till.
+SPECIFIKATION_1790 = {
+    "riksdaler": 768,
+    "skilling": 16,
+}
+
+
 def test_valorer_foljer_specifikationen():
-    assert VALORER == SPECIFIKATION
+    assert VALORER == {**SPECIFIKATION, **SPECIFIKATION_1790}
+
+
+@pytest.mark.parametrize(
+    "penningar, valor, forvantat",
+    [
+        (16, "skilling", 1),
+        (768, "skilling", 48),
+        (384, "skilling", 24),
+        (768, "riksdaler", 1),
+    ],
+)
+def test_fran_penningar_1790(penningar, valor, forvantat):
+    assert fran_penningar(penningar, valor) == forvantat
 
 
 @pytest.mark.parametrize("valor, penningar", SPECIFIKATION.items())
@@ -47,7 +67,7 @@ def test_fran_penningar(penningar, valor, forvantat):
 
 def test_fran_penningar_okand_valor():
     with pytest.raises(ValueError, match="Okänd valör"):
-        fran_penningar(10, "skilling")
+        fran_penningar(10, "krona")
 
 
 def test_fran_penningar_negativt_antal():
